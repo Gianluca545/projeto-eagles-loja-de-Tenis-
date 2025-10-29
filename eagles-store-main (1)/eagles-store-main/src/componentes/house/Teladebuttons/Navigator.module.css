@@ -1,0 +1,62 @@
+body {
+  background-color: aliceblue;
+}
+
+.comp-cabecalho {
+  display: flex;
+  justify-content: space-between;
+  padding: 30px;
+  background-color: #dac521;
+  color: #fff;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.buttons {
+  display: inline-flex;
+  flex-direction: column;
+  padding-top: 80px;
+  gap: 40px;
+  align-items: center;
+  text-align: center;
+  margin-left: 620px;
+  width: 30%;
+}
+
+.button {
+  background-color: black;
+  border-radius: 1000px;
+  color: white;
+  width: 300px;
+  height: 40px;
+  font-size: large;
+}
+button:hover {
+  cursor: pointer;
+  background-color: rgb(32, 221, 235);
+  color: rgb(0, 0, 0);
+}
+
+.button-navigator {
+  background-color: black;
+  color: white;
+  border-radius: 1000px;
+  width: 300px;
+  height: 40px;
+  font-size: large;
+}
+
+.button-navigator:hover {
+  cursor: pointer;
+  background-color: rgb(32, 221, 235);
+  color: rgb(0, 0, 0);
+}
+
+.eagles {
+  position: absolute;
+  margin-top: -300px;
+  left: 70px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
